@@ -289,7 +289,7 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
               </div>
             </div>
 
-            {/* Right 3D CSS/SVG Book Cover Mockup: FREE EDITION */}
+            {/* Right Uploaded Book Cover: FREE EDITION */}
             <div className="flex justify-center lg:col-span-5 lg:justify-end">
               <div className="relative w-full max-w-[340px]">
                 {/* Book page stack / shadow depth */}
@@ -302,58 +302,12 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
                   className="absolute inset-y-1 -right-1 left-1.5 rounded-r-2xl border border-slate-200 bg-slate-50"
                 />
 
-                {/* Front Cover */}
-                <div className="relative flex min-h-[410px] flex-col justify-between overflow-hidden rounded-2xl border border-slate-800 bg-[#0F223D] p-7 text-white shadow-[0_24px_48px_-16px_rgba(15,34,61,0.45)]">
-                  {/* Spine accent */}
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-black/40 to-transparent"
-                  />
-
-                  <div className="relative z-10 flex items-center justify-between border-b border-slate-700/80 pb-4">
-                    <span className="text-[11px] font-bold tracking-wider text-[#059669]">
-                      FREE EDITION
-                    </span>
-                    <span className="text-[11px] font-medium text-slate-300">14 σελίδες • Δεκ. 2026</span>
-                  </div>
-
-                  <div className="relative z-10 my-6">
-                    {/* Crisp SVG Vector Mark */}
-                    <svg
-                      width="44"
-                      height="44"
-                      viewBox="0 0 44 44"
-                      fill="none"
-                      aria-hidden="true"
-                      className="mb-5"
-                    >
-                      <rect width="44" height="44" rx="10" fill="#059669" fillOpacity="0.16" />
-                      <rect x="0.5" y="0.5" width="43" height="43" rx="9.5" stroke="#059669" strokeOpacity="0.5" />
-                      <path
-                        d="M14 29L22 14L30 29H14Z"
-                        stroke="#34D399"
-                        strokeWidth="2"
-                        strokeLinejoin="round"
-                      />
-                      <circle cx="22" cy="24" r="2.2" fill="#34D399" />
-                    </svg>
-
-                    <p className="text-xs font-semibold tracking-wide text-emerald-300">
-                      ΕΛΛΗΝΙΚΟΣ ΟΔΗΓΟΣ ΑΓΟΡΑΣ
-                    </p>
-                    <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight tracking-tight text-white">
-                      CHATGPT ADS BLUEPRINT | FREE EDITION
-                    </h2>
-                    <p className="mt-2.5 text-sm font-medium leading-snug text-slate-200">
-                      Η Νέα Εποχή της Διαφήμισης
-                    </p>
-                  </div>
-
-                  <div className="relative z-10 flex items-center justify-between border-t border-slate-700/80 pt-4 text-xs">
-                    <span className="font-semibold text-white">{FUNNEL_CONFIG.BRAND.name}</span>
-                    <span className="text-emerald-300 font-medium">theopenmind.club</span>
-                  </div>
-                </div>
+                <img
+                  src="/assets/aistudio/Bildschirmfoto_2026-12-21_um_16.17.51_5da5947f.png"
+                  alt="ChatGPT Ads Blueprint | Free Edition — Η Νέα Εποχή της Διαφήμισης (The Open Mind Club)"
+                  referrerPolicy="no-referrer"
+                  className="relative block w-full h-auto rounded-2xl border border-slate-800 bg-[#0F223D] shadow-[0_24px_48px_-16px_rgba(15,34,61,0.45)]"
+                />
               </div>
             </div>
           </div>

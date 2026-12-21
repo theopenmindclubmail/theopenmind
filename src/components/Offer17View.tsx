@@ -94,7 +94,7 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
         <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8 lg:p-10">
           <div className="text-center">
             <p className="text-xs font-bold tracking-wide text-[#D97706]">
-              CHATGPT ADS BLUEPRINT PRO EDITION • 18 ΣΕΛΙΔΕΣ + 4 VIDEO QR WALKTHROUGHS
+              CHATGPT ADS BLUEPRINT PRO EDITION • 36 ΣΕΛΙΔΕΣ + 4 VIDEO QR WALKTHROUGHS
             </p>
             <h1 className="mx-auto mt-3 max-w-3xl font-display text-[clamp(1.65rem,3.6vw,2.6rem)] font-extrabold leading-[1.14] tracking-tight text-[#0F223D] text-balance">
               Μην μείνεις στο 33% που κολλάει στις «δοκιμές» — Πέρασε απόψε στο 1,7% που μετράει πραγματικό ROI.
@@ -104,13 +104,13 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
               <strong className="text-[#0F223D]">
                 ChatGPT Ads Blueprint PRO Edition — CHATGPT ADS &amp; BUSINESS AGENTS BLUEPRINT (17€)
               </strong>{' '}
-              σου δίνει όλο το πρακτικό σύστημα (18 σελίδες + 4 Video QR Walkthroughs) για να το στήσεις μόνος σου σε
+              σου δίνει όλο το πρακτικό σύστημα (36 σελίδες + 4 Video QR Walkthroughs) για να το στήσεις μόνος σου σε
               1 απόγευμα, χωρίς να πετάξεις budget σε λάθος tracking ή απορριφθείσες καμπάνιες.
             </p>
           </div>
 
           <div className="mt-10 grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
-            {/* Left: 3D Mockup Cover (Dark Navy + Gold Pro Edition) */}
+            {/* Left: Uploaded Pro Edition Cover Image */}
             <div className="lg:col-span-5">
               <div className="relative mx-auto max-w-[340px]">
                 <div
@@ -122,58 +122,12 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
                   className="absolute inset-y-1 -right-1 left-1.5 rounded-r-2xl border border-slate-200 bg-slate-100"
                 />
 
-                <div className="relative flex min-h-[400px] flex-col justify-between overflow-hidden rounded-2xl border border-amber-500/40 bg-[#0F223D] p-7 text-white shadow-[0_24px_48px_-16px_rgba(15,34,61,0.5)]">
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-black/45 to-transparent"
-                  />
-
-                  <div className="relative z-10 flex items-center justify-between border-b border-slate-700/80 pb-4">
-                    <span className="text-[11px] font-bold tracking-wider text-[#D97706]">
-                      PRO EDITION
-                    </span>
-                    <span className="text-[11px] font-medium text-slate-300">18 σελίδες • Δεκ. 2026</span>
-                  </div>
-
-                  <div className="relative z-10 my-5">
-                    <svg
-                      width="44"
-                      height="44"
-                      viewBox="0 0 44 44"
-                      fill="none"
-                      aria-hidden="true"
-                      className="mb-5"
-                    >
-                      <rect width="44" height="44" rx="10" fill="#D97706" fillOpacity="0.18" />
-                      <rect x="0.5" y="0.5" width="43" height="43" rx="9.5" stroke="#D97706" strokeOpacity="0.55" />
-                      <path
-                        d="M14 28L22 14L30 28H14Z"
-                        stroke="#FBBF24"
-                        strokeWidth="2"
-                        strokeLinejoin="round"
-                      />
-                      <circle cx="22" cy="23.5" r="2.2" fill="#FBBF24" />
-                    </svg>
-
-                    <p className="text-xs font-bold tracking-wide text-[#D97706]">
-                      ΠΛΗΡΗΣ ΟΔΗΓΟΣ ΕΦΑΡΜΟΓΗΣ 2026–2027
-                    </p>
-                    <h2 className="mt-2 font-display text-xl font-extrabold leading-tight tracking-tight text-white">
-                      CHATGPT ADS &amp; BUSINESS AGENTS BLUEPRINT | PRO EDITION
-                    </h2>
-                    <p className="mt-3 text-xs leading-relaxed text-slate-300">
-                      4 Video QR Walkthroughs · Templates · JSON-LD &amp; robots.txt · Pixel (__oppref)
-                    </p>
-                  </div>
-
-                  <div className="relative z-10 flex items-center justify-between border-t border-slate-700/80 pt-4">
-                    <span className="text-xs font-semibold text-white">{FUNNEL_CONFIG.BRAND.name}</span>
-                    <div className="flex items-baseline gap-2 tabular-nums">
-                      <span className="text-xs text-slate-400 line-through">47€</span>
-                      <span className="font-display text-xl font-extrabold text-[#D97706]">17€</span>
-                    </div>
-                  </div>
-                </div>
+                <img
+                  src="/assets/aistudio/Bildschirmfoto_2026-12-21_um_16.15.36_071f6d04.png"
+                  alt="ChatGPT Ads & Business Agents Blueprint — PRO Edition (The Open Mind Club)"
+                  referrerPolicy="no-referrer"
+                  className="relative block w-full h-auto rounded-2xl border border-slate-800 bg-[#0F223D] shadow-[0_24px_48px_-16px_rgba(15,34,61,0.5)]"
+                />
               </div>
 
               {/* 14-Day Money-Back Guarantee */}
@@ -204,7 +158,7 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
                 </div>
 
                 <p className="mt-5 text-sm font-bold text-[#0F223D]">
-                  Τι παίρνεις μέσα στο 18-σέλιδο Pro Edition Blueprint:
+                  Τι παίρνεις μέσα στο 36-σέλιδο Pro Edition Blueprint:
                 </p>
 
                 <ul className="mt-4 space-y-3.5">
