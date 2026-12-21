@@ -1,0 +1,6 @@
+{
+  "name": "AI Growth GR — ChatGPT Ads & Business Agents Starter Kit",
+  "description": "Δωρεάν τεστ ετοιμότητας ChatGPT Ads, Ελληνικός Οδηγός PDF και Starter Kit για ελληνικές επιχειρήσεις (2026–2027).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
