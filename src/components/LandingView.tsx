@@ -314,7 +314,7 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
                     <span className="text-[11px] font-bold tracking-wider text-[#059669]">
                       FREE EDITION
                     </span>
-                    <span className="text-[11px] font-medium text-slate-300">9 σελίδες • Δεκ. 2026</span>
+                    <span className="text-[11px] font-medium text-slate-300">14 σελίδες • Δεκ. 2026</span>
                   </div>
 
                   <div className="relative z-10 my-6">

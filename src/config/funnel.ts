@@ -21,9 +21,9 @@ export const SYSTEME_CHECKOUT_17_URL = 'https://theopenmindclub.systeme.io/pro17
 /** 3. Προεπιλεγμένο Tag ID για το tag "GR" στο Systeme.io (σε production υπερισχύει το process.env.SYSTEME_TAG_ID) */
 export const SYSTEME_TAG_ID = 172061;
 
-/** 4. Direct URL λήψης για το «ChatGPT Ads Blueprint | Free Edition» (9 σελίδες, Δεκ. 2026) */
+/** 4. Direct URL λήψης για το «ChatGPT Ads Blueprint | Free Edition» (14 σελίδες, Έκδοση 2.0 για Κινητό, Δεκ. 2026) */
 export const FREE_PDF_DOWNLOAD_URL =
-  'https://theopenmind.club/downloads/ChatGPT-Ads-Blueprint-Free-Edition-Dec2026.pdf';
+  '/assets/aistudio/ChatGPT-Ads-Blueprint-Mobile-Free-Edition_db2c559d.pdf';
 
 /** 5. Διαδρομή ενσωματωμένης σελίδας Λίστας Αναμονής Προτεραιότητας (/waitlist) */
 export const WAITING_LIST_URL = '/waitlist';
