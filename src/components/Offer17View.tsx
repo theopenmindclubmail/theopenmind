@@ -14,12 +14,12 @@ const TIMER_STORAGE_KEY = 'aigrowth_offer17_deadline_v1';
 const OFFER_DURATION_MS = 15 * 60 * 1000;
 
 const PRO_OFFER_BULLETS = [
-  'Βήμα-βήμα στήσιμο Ads Manager Beta στην Ελλάδα & χρέωσης (χωρίς να κάψεις το €15/ημέρα minimum).',
-  'Πλήρης οδηγός ChatGPT Business Hub & Business Agents («Ask a question») με copy-paste ελληνικά Guidelines.',
-  'Έτοιμος κώδικας robots.txt & JSON-LD Schema + προδιαγραφές Product Feed (για WooCommerce / Shopify).',
-  'Στρατηγική GEO (AI Visibility) για να σε προτείνει το ChatGPT ΚΑΙ στους συνδρομητές Plus/Pro που δεν βλέπουν διαφημίσεις.',
-  'Οδηγός OpenAI Pixel (oaiq) & διατήρησης του __oppref cookie — ώστε να μη χάνεται η μέτρηση μετατροπών.',
-  '15+ Έτοιμα Ελληνικά Prompts, 5 Ελληνικά Σενάρια Κλάδων, 4 Video QR Walkthroughs & Checklist GDPR / EU AI Act.',
+  'Βήμα-βήμα στήσιμο Ads Manager & Χρέωσης στην Ελλάδα (χωρίς να κάψεις το ελάχιστο των €15/ημέρα σε λάθος ρυθμίσεις).',
+  'Πλήρης οδηγός ChatGPT Business Hub & Business Agents («Ask a question») με έτοιμα ελληνικά Guidelines.',
+  'Στρατηγική GEO (AI Visibility): πώς σε προτείνει το ChatGPT οργανικά ΚΑΙ στους συνδρομητές Plus/Pro.',
+  'Έτοιμος κώδικας robots.txt, JSON-LD & Product Feeds με απλές εξηγήσεις (copy-paste, χωρίς προγραμματισμό).',
+  'Εγκατάσταση OpenAI Pixel (oaiq) & προστασία του __oppref cookie για να μη χάνεις καμία μέτρηση.',
+  '4 Βίντεο Οθόνης (QR + Links κινητού), 15+ Ελληνικά Prompts, 5 Σενάρια Επιχειρήσεων & Checklist GDPR / EU AI Act.',
 ];
 
 function getInitialRemainingSeconds(): number {
@@ -44,7 +44,7 @@ function getInitialRemainingSeconds(): number {
   }
 }
 
-export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEmail, onNavigate }) => {
+export const Offer17View: React.FC<Offer17ViewProps> = ({ onNavigate }) => {
   const [secondsLeft, setSecondsLeft] = useState<number>(() => getInitialRemainingSeconds());
 
   useEffect(() => {
@@ -68,8 +68,8 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
       <div className="border-b border-emerald-200 bg-emerald-50">
         <div className="mx-auto flex max-w-5xl items-center justify-center px-4 py-3 text-center text-xs font-semibold text-[#0F223D] sm:text-sm">
           <span>
-            ✓ Έτοιμο{leadFirstName ? `, ${leadFirstName}` : ''}! Το «ChatGPT Ads Blueprint | Free Edition» στάλθηκε στο
-            email σου{leadEmail ? ` (${leadEmail})` : ''}. (Έλεγξε και τα Προσφορές/Spam).
+            ✓ Έτοιμο! Ο δωρεάν οδηγός «ChatGPT Ads Blueprint | Free Edition» στάλθηκε στο email σου. (Έλεγξε και τον
+            φάκελο Προσφορές ή Spam μέσα στα επόμενα 2 λεπτά).
           </span>
         </div>
       </div>
@@ -94,18 +94,16 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
         <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8 lg:p-10">
           <div className="text-center">
             <p className="text-xs font-bold tracking-wide text-[#D97706]">
-              CHATGPT ADS BLUEPRINT PRO EDITION • 36 ΣΕΛΙΔΕΣ + 4 VIDEO QR WALKTHROUGHS
+              ΠΕΡΙΜΕΝΕ ΛΙΓΟ ΠΡΙΝ ΚΛΕΙΣΕΙΣ ΑΥΤΗ ΤΗ ΣΕΛΙΔΑ...
             </p>
             <h1 className="mx-auto mt-3 max-w-3xl font-display text-[clamp(1.65rem,3.6vw,2.6rem)] font-extrabold leading-[1.14] tracking-tight text-[#0F223D] text-balance">
-              Μην μείνεις στο 33% που κολλάει στις «δοκιμές» — Πέρασε απόψε στο 1,7% που μετράει πραγματικό ROI.
+              Μην μείνεις στο 33% που κολλάει στις «δοκιμές» — Στήσε όλο το σύστημα απόψε σε 1 απόγευμα (χωρίς να
+              πετάξεις budget)
             </h1>
             <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
-              Ο δωρεάν οδηγός σού δείχνει τι αλλάζει. Το{' '}
-              <strong className="text-[#0F223D]">
-                ChatGPT Ads Blueprint PRO Edition — CHATGPT ADS &amp; BUSINESS AGENTS BLUEPRINT (17€)
-              </strong>{' '}
-              σου δίνει όλο το πρακτικό σύστημα (36 σελίδες + 4 Video QR Walkthroughs) για να το στήσεις μόνος σου σε
-              1 απόγευμα, χωρίς να πετάξεις budget σε λάθος tracking ή απορριφθείσες καμπάνιες.
+              Ο δωρεάν οδηγός σού δείχνει τι αλλάζει στην Ελλάδα. Ο Πλήρης Πρακτικός Οδηγός Εφαρμογής (Pro Edition)
+              σού δίνει έτοιμα βήματα, κώδικα για copy-paste, 15+ ελληνικά Prompts και 4 βίντεο οθόνης — σχεδιασμένος
+              να διαβάζεται άνετα και από κινητό — για να μπεις κατευθείαν στο 1,7% που μετράει πραγματικό αποτέλεσμα.
             </p>
           </div>
 
@@ -136,9 +134,10 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
                 <div>
                   <p className="text-xs font-bold text-[#0F223D]">Εγγύηση Επιστροφής Χρημάτων 14 Ημερών</p>
                   <p className="mt-0.5 text-xs leading-relaxed text-slate-600">
-                    Αν δεν μείνεις 100% ικανοποιημένος από την πρακτική αξία του Pro Edition, στείλε email στο{' '}
-                    <span className="font-semibold text-[#0F223D]">{FUNNEL_CONFIG.BRAND.contactEmail}</span> εντός 14
-                    ημερών για πλήρη επιστροφή χρημάτων.
+                    Αν ανοίξεις τον οδηγό και νιώσεις ότι δεν σου γλίτωσε πολλαπλάσιο χρόνο και χρήμα από τα 17€,
+                    στείλε μας ένα email στο{' '}
+                    <span className="font-semibold text-[#0F223D]">{FUNNEL_CONFIG.BRAND.contactEmail}</span> και σου
+                    επιστρέφουμε όλο το ποσό χωρίς ερωτήσεις.
                   </p>
                 </div>
               </div>
@@ -180,11 +179,11 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
                   rel="noopener noreferrer"
                   className="flex min-h-[56px] w-full items-center justify-center rounded-xl bg-[#059669] px-6 py-4 text-center text-sm sm:text-base font-extrabold text-white hover:bg-[#047857] active:scale-[0.99] transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#059669]"
                 >
-                  ΑΠΟΚΤΗΣΕ ΤΟ PRO EDITION BLUEPRINT ΤΩΡΑ (17€) →
+                  ΝΑΙ, ΘΕΛΩ ΤΟΝ ΠΛΗΡΗ ΟΔΗΓΟ ΕΦΑΡΜΟΓΗΣ (17€) →
                 </a>
 
                 <p className="text-center text-xs text-slate-500">
-                  Ασφαλής πληρωμή με κάρτα / Apple Pay / Google Pay · Άμεση παράδοση στο email σου
+                  🔒 Ασφαλής πληρωμή με κάρτα μέσω Stripe • Άμεση παράδοση στο email σου και στην οθόνη
                 </p>
 
                 <div className="pt-2 text-center">
@@ -193,7 +192,7 @@ export const Offer17View: React.FC<Offer17ViewProps> = ({ leadFirstName, leadEma
                     onClick={() => onNavigate('free-guide')}
                     className="cursor-pointer min-h-[44px] px-2 text-xs font-medium text-slate-600 underline underline-offset-4 hover:text-[#0F223D] sm:text-sm"
                   >
-                    Όχι ευχαριστώ, θα ξεκινήσω μόνο με το Free Edition PDF →
+                    Όχι ευχαριστώ, θα ξεκινήσω μόνο με τον δωρεάν οδηγό →
                   </button>
                 </div>
               </div>
