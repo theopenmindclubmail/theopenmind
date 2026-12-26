@@ -289,24 +289,14 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
               </div>
             </div>
 
-            {/* Right Uploaded Book Cover: FREE EDITION */}
+            {/* Right Uploaded 3D Book Mockup: FREE EDITION */}
             <div className="flex justify-center lg:col-span-5 lg:justify-end">
-              <div className="relative w-full max-w-[340px]">
-                {/* Book page stack / shadow depth */}
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-y-2 -right-2.5 left-3 rounded-r-2xl border border-slate-300 bg-white shadow-md"
-                />
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-y-1 -right-1 left-1.5 rounded-r-2xl border border-slate-200 bg-slate-50"
-                />
-
+              <div className="w-full max-w-[420px]">
                 <img
-                  src="/assets/aistudio/Bildschirmfoto_2026-12-21_um_16.17.51_5da5947f.png"
+                  src="/assets/aistudio/Generated_Image_December_26__2026_-_2_48PM_125d7d4d.png"
                   alt="ChatGPT Ads Blueprint | Free Edition — Η Νέα Εποχή της Διαφήμισης (The Open Mind Club)"
                   referrerPolicy="no-referrer"
-                  className="relative block w-full h-auto rounded-2xl border border-slate-800 bg-[#0F223D] shadow-[0_24px_48px_-16px_rgba(15,34,61,0.45)]"
+                  className="block h-auto w-full rounded-2xl shadow-[0_20px_48px_-24px_rgba(15,34,61,0.2)]"
                 />
               </div>
             </div>
