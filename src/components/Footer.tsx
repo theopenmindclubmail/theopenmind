@@ -41,7 +41,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               onClick={() => onNavigate('waitlist')}
               className="cursor-pointer hover:text-[#059669] hover:underline underline-offset-4 whitespace-nowrap"
             >
-              Λίστα Αναμονής
+              Λίστα Αναμονής (Πλήρης Οδηγός)
             </button>
             <span aria-hidden="true" className="text-slate-300">
               •

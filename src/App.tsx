@@ -148,7 +148,7 @@ export default function App() {
   );
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F223D]">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-[#F8FAFC] text-[#0F223D]">
       <Header currentView={currentView} onNavigate={navigate} onStartQuiz={handleStartQuiz} />
 
       <div className="flex-1">

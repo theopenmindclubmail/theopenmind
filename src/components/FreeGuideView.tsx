@@ -2,13 +2,9 @@ import React, { useEffect, useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
-  ArrowRight,
   CheckCircle2,
   Download,
-  ExternalLink,
-  Layers,
   Loader2,
-  Sparkles,
 } from 'lucide-react';
 import { FUNNEL_CONFIG } from '../config/funnel';
 import type { AppView } from './Header';
@@ -88,8 +84,11 @@ export const FreeGuideView: React.FC<FreeGuideViewProps> = ({
 
           <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-base">
             Στείλαμε το <strong>«ChatGPT Ads Blueprint | Free Edition — Η Νέα Εποχή της Διαφήμισης»</strong> (14
-            σελίδες, Δεκ. 2026) στο email σου{leadEmail ? ` (${leadEmail})` : ''}. Αν δεν το δεις στα εισερχόμενα σε 2
-            λεπτά, έλεγξε τους φακέλους <strong>Προσφορές</strong> ή <strong>Spam</strong>.
+            σελίδες, Δεκ. 2026) στο email σου{leadEmail ? ` (${leadEmail})` : ''}.
+          </p>
+
+          <p className="mt-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-semibold text-[#0F223D] sm:text-sm">
+            Έλεγξε τα Εισερχόμενα, Προσφορές ή Spam μέσα στα επόμενα 2 λεπτά.
           </p>
 
           {typeof score === 'number' && (
@@ -141,62 +140,42 @@ export const FreeGuideView: React.FC<FreeGuideViewProps> = ({
           )}
         </section>
 
-        {/* 2. Subtle Waiting List Card */}
+        {/* 2. Optional Next Step Recommendation Box (Systeme.io Affiliate + Waitlist Link) */}
         <section className="rounded-2xl border border-slate-200 bg-[#0F223D] p-6 text-white sm:p-8">
-          <div className="flex items-center gap-2 text-[#D97706]">
-            <Sparkles className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span className="text-xs font-bold tracking-tight">Περιορισμένες Θέσεις Προσεχώς</span>
-          </div>
+          <h2 className="font-display text-xl font-extrabold text-white sm:text-2xl">
+            Επόμενο Βήμα (Προαιρετικό)
+          </h2>
 
-          <p className="mt-3 text-base font-bold leading-snug text-white sm:text-lg">
-            Περιορισμένες Θέσεις Προσεχώς: Θέλεις να μπεις στη Λίστα Αναμονής Προτεραιότητας αν ανοίξουμε θέσεις
-            υλοποίησης για επιλεγμένες ελληνικές επιχειρήσεις;
+          <p className="mt-3 text-sm leading-relaxed text-slate-200 sm:text-base">
+            Αν θέλεις να στήσεις άμεσα τη landing page, το funnel και τους αυτοματισμούς σου χωρίς τεχνικό πονοκέφαλο,
+            ξεκίνα δωρεάν με το εργαλείο που χρησιμοποιώ κι εγώ.
           </p>
 
-          <p className="mt-2.5 text-sm leading-relaxed text-slate-300">
-            Αυτή την περίοδο εστιάζουμε αποκλειστικά στην εκπαίδευση και τα εργαλεία της κοινότητας. Η εγγραφή στη
-            λίστα δεν έχει καμία δέσμευση.
-          </p>
-
-          <div className="mt-5">
-            <button
-              type="button"
-              onClick={() => onNavigate('waitlist')}
-              className="cursor-pointer inline-flex min-h-[46px] items-center justify-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-bold text-[#0F223D] hover:bg-slate-100 transition-colors"
-            >
-              <span>Είσοδος στη Λίστα Αναμονής Προτεραιότητας</span>
-              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-            </button>
-          </div>
-        </section>
-
-        {/* 3. Funnel Toolkit Note */}
-        <section className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-start gap-3">
-              <Layers className="mt-0.5 h-5 w-5 shrink-0 text-[#0F223D]" aria-hidden="true" />
-              <div>
-                <p className="text-xs font-semibold text-slate-500">Εργαλείο Κοινότητας</p>
-                <a
-                  href={systemeAffiliateHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-0.5 block text-sm font-bold text-[#0F223D] hover:text-[#059669] hover:underline underline-offset-4 transition-colors"
-                >
-                  Το δωρεάν εργαλείο που χρησιμοποιούμε στο The Open Mind Club για Landing Pages, Checkout &amp; Email
-                  Funnels →
-                </a>
-              </div>
-            </div>
-
+          <div className="mt-6">
             <a
               href={systemeAffiliateHref}
               target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-lg border border-slate-300 px-4 py-2 text-xs font-bold text-[#0F223D] hover:bg-slate-50 transition-colors whitespace-nowrap"
+              rel="noopener noreferrer sponsored"
+              className="flex min-h-[52px] w-full items-center justify-center rounded-xl bg-[#059669] px-6 py-3.5 text-center text-sm sm:text-base font-extrabold text-white hover:bg-[#047857] active:scale-[0.99] transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
             >
-              <span>Άνοιγμα Systeme.io</span>
-              <ExternalLink className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
+              Δοκίμασε το Systeme.io Δωρεάν →
+            </a>
+            <p className="mt-2.5 text-center text-[11px] leading-relaxed text-slate-300">
+              *Affiliate link: αν αποφασίσεις αργότερα να αναβαθμίσεις, μπορεί να λάβω μια μικρή προμήθεια χωρίς κανένα
+              έξτρα κόστος για σένα.
+            </p>
+          </div>
+
+          <div className="mt-5 border-t border-slate-700/80 pt-4 text-center">
+            <a
+              href={FUNNEL_CONFIG.WAITING_LIST_URL}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('waitlist');
+              }}
+              className="inline-flex min-h-[40px] items-center justify-center text-sm font-semibold text-white underline underline-offset-4 hover:text-emerald-300 transition-colors"
+            >
+              Ή μπες στη Λίστα Αναμονής (Πλήρης Οδηγός) →
             </a>
           </div>
         </section>

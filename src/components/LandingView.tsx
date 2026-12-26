@@ -28,7 +28,7 @@ interface LandingViewProps {
 
 const PARADOX_STATS = [
   {
-    metric: '18,5%',
+    metric: '18,4%',
     label: 'Χρήση AI στην Ελλάδα',
     source: 'Eurostat, Δεκέμβριος 2026',
     description:
@@ -255,7 +255,7 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
   return (
     <main>
       {/* ΕΝΟΤΗΤΑ 1: Above The Fold (Hero Section) */}
-      <section className="border-b border-slate-200/80 bg-[#F8FAFC]">
+      <section className="overflow-x-clip border-b border-slate-200/80 bg-[#F8FAFC]">
         <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16 lg:py-20">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Left Copy Column */}
@@ -265,8 +265,8 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
               </p>
 
               <h1 className="mt-4 font-display text-[clamp(1.85rem,3.8vw,3.05rem)] font-extrabold leading-[1.12] tracking-tight text-[#0F223D] text-balance">
-                Οι Διαφημίσεις ΜΕΣΑ στο ChatGPT Μόλις Άνοιξαν στην Ελλάδα. Πώς Αξιοποιείς το Νέο Κύμα Προβολής Πριν
-                Γεμίσει η Αγορά;
+                Οι Διαφημίσεις ΜΕΣΑ στο ChatGPT Είναι Τώρα Ανοιχτές στην Ελλάδα. Πώς Αξιοποιείς το Νέο Κύμα Προβολής
+                Πριν Γεμίσει η Αγορά;
               </h1>
 
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
@@ -289,15 +289,46 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
               </div>
             </div>
 
-            {/* Right Uploaded 3D Book Mockup: FREE EDITION */}
+            {/* Right Uploaded 3D Book Mockup + Inner Checklist Preview Teaser */}
             <div className="flex justify-center lg:col-span-5 lg:justify-end">
-              <div className="w-full max-w-[420px]">
+              <div className="relative w-full max-w-[420px] sm:pb-16">
                 <img
                   src="/assets/aistudio/Generated_Image_December_26__2026_-_2_48PM_125d7d4d.png"
                   alt="ChatGPT Ads Blueprint | Free Edition — Η Νέα Εποχή της Διαφήμισης (The Open Mind Club)"
                   referrerPolicy="no-referrer"
-                  className="block h-auto w-full rounded-2xl shadow-[0_20px_48px_-24px_rgba(15,34,61,0.2)]"
+                  className="relative z-10 block h-auto w-full rounded-2xl shadow-[0_20px_48px_-24px_rgba(15,34,61,0.2)]"
                 />
+
+                {/* Tilted inner-page teaser card (Checklist preview) */}
+                <div
+                  aria-label="Προεπισκόπηση εσωτερικής σελίδας: 10-Point Checklist Εκκίνησης"
+                  className="relative z-20 mx-auto -mt-12 w-[88%] rotate-1 rounded-xl border border-slate-200 bg-white p-4 shadow-[0_18px_40px_-16px_rgba(15,34,61,0.22)] sm:absolute sm:bottom-0 sm:right-2 sm:mx-0 sm:mt-0 sm:w-[270px] sm:rotate-2"
+                >
+                  <p className="text-[10px] font-bold tracking-wider text-[#059669]">
+                    ΜΕΣΑ ΣΤΟΝ ΟΔΗΓΟ • ΠΡΟΕΠΙΣΚΟΠΗΣΗ
+                  </p>
+                  <p className="mt-1 font-display text-sm font-extrabold text-[#0F223D]">
+                    10-Point Checklist Εκκίνησης
+                  </p>
+                  <ul className="mt-2.5 space-y-1.5 text-xs font-medium text-slate-700">
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#059669]" aria-hidden="true" />
+                      <span>Landing Page &amp; Καθαρή Προσφορά</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#059669]" aria-hidden="true" />
+                      <span>Tracking (oaiq) &amp; KPIs</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#059669]" aria-hidden="true" />
+                      <span>GDPR &amp; Νομική Ετοιμότητα</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#059669]" aria-hidden="true" />
+                      <span>Επιλεξιμότητα Κλάδου (Ελλάδα)</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -754,9 +785,28 @@ export const LandingView: React.FC<LandingViewProps> = ({ onNavigate, onLeadCapt
               <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-7">
                 <p className="text-xs font-bold tracking-wide text-[#059669]">ΠΟΙΟΙ ΕΙΜΑΣΤΕ</p>
                 <h2 className="mt-2 font-display text-xl font-extrabold text-[#0F223D]">
-                  Από το The Open Mind Club (theopenmind.club)
+                  Από το The Open Mind Club
                 </h2>
-                <p className="mt-3 text-sm leading-relaxed text-slate-700">
+
+                {/* Author Row with Full Uncropped Logo */}
+                <div className="mt-4 flex items-center gap-4 rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4">
+                  <img
+                    src="/assets/aistudio/Bildschirmfoto_2025-12-14_um_13.55.44_5597a37e.png"
+                    alt="theopenmind.club mailcast — Εμμανουήλ Μιχαλίτσης"
+                    referrerPolicy="no-referrer"
+                    className="h-24 w-auto shrink-0 object-contain mix-blend-multiply sm:h-28"
+                  />
+                  <div className="min-w-0">
+                    <p className="font-display text-sm font-extrabold text-[#0F223D] sm:text-base">
+                      Εμμανουήλ Μιχαλίτσης
+                    </p>
+                    <p className="mt-0.5 text-xs font-medium text-slate-600">
+                      Δημιουργός, The Open Mind Club
+                    </p>
+                  </div>
+                </div>
+
+                <p className="mt-4 text-sm leading-relaxed text-slate-700">
                   Στόχος μας είναι να μεταφράζουμε τις ταχύτατες εξελίξεις της Τεχνητής Νοημοσύνης σε απλά, εφαρμόσιμα
                   βήματα για ελληνικές επιχειρήσεις και επαγγελματίες — ώστε να κερδίζεις χρόνο και προβάδισμα χωρίς
                   τεχνικό πονοκέφαλο.
