@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { FUNNEL_CONFIG } from '../config/funnel';
 import type { AppView } from './Header';
+import { QuizShareCard } from './QuizShareCard';
 
 interface FreeGuideViewProps {
   leadFirstName?: string;
@@ -139,6 +140,9 @@ export const FreeGuideView: React.FC<FreeGuideViewProps> = ({
             </div>
           )}
         </section>
+
+        {/* Share Card (Social Currency + Manual Bonus Hook) */}
+        <QuizShareCard score={score} categoryLabel={categoryLabel} />
 
         {/* 2. Optional Next Step Recommendation Box (Systeme.io Affiliate + Waitlist Link) */}
         <section className="rounded-2xl border border-slate-200 bg-[#0F223D] p-6 text-white sm:p-8">
